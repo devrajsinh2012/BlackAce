@@ -1,0 +1,11 @@
+# Render.com Blueprint — Backend
+services:
+  - type: web
+    name: blackace-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    plan: free
+    envVars:
+      - key: PORT
+        value: 8080
